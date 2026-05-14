@@ -1,17 +1,33 @@
-# flutter_application_1
+# Tugas Praktikum PBM 2026
 
-A new Flutter project.
+**Nama:** [nama kamu]
+**NIM:** 242410102066
+**Kelas:** [kelas kamu]
 
-## Getting Started
+## Deskripsi
+Aplikasi katalog produk berbasis Flutter dengan fitur login,
+manajemen produk, dan submit tugas via REST API.
 
-This project is a starting point for a Flutter application.
+## Screenshot
 
-A few resources to get you started if this is your first Flutter project:
+### Login Screen
+![Login](screenshots/login.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Katalog Produk
+![Home](screenshots/home.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Tambah Produk
+![Add Product](screenshots/add_product.png)
+
+### Submit Tugas
+![Submit](screenshots/submit.png)
+
+## Cara Menjalankan
+1. Clone repository ini
+2. Jalankan `flutter pub get`
+3. Jalankan `flutter run`
+
+## Dependencies
+- http: ^1.2.1
+- shared_preferences: ^2.3.2
+- google_fonts: ^6.2.1
