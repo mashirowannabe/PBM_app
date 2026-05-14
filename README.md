@@ -1,8 +1,8 @@
 # Tugas Praktikum PBM 2026
 
-**Nama:** [nama kamu]
+**Nama:** [Ihza Akbari Shoma]
 **NIM:** 242410102066
-**Kelas:** [kelas kamu]
+**Kelas:** [PBM B]
 
 ## Deskripsi
 Aplikasi katalog produk berbasis Flutter dengan fitur login,
